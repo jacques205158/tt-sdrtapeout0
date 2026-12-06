@@ -19,6 +19,11 @@
   "//": "The value is in nanoseconds, so 20ns == 50MHz.",
   "CLOCK_PERIOD": 500,
 
+  "//": "Gate groups of registers that share a clock enable.",
+  "SYNTH_CLOCKGATE_MIN_WIDTH": 4,
+  "SYNTH_CLOCKGATE_POSEDGE_ICG": "gf180mcu_fd_sc_mcu7t5v0__icgtp_4/E/CLK/Q",
+  "SYNTH_CLOCKGATE_TIE_LO": "TE",
+
   "//": "Repair electrical violations using global-route parasitics.",
   "RUN_POST_GRT_DESIGN_REPAIR": true,
   "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 25,

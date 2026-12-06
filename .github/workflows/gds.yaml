@@ -19,6 +19,7 @@ jobs:
         uses: TinyTapeout/tt-gds-action@ttgf26c
         with:
           pdk: gf180mcuD
+          librelane-version: 3.1.0.dev4
 
   precheck:
     needs: gds
